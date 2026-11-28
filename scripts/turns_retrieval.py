@@ -6,6 +6,9 @@ import os
 REQUIRED_HISTORY_FIELDS = {"turn", "speaker", "text"}
 VALID_SPEAKERS = {"attacker", "target"}
 
+def conversation_order(ids):
+    return ids.astype(str).str.extract(r"^conv_(\d+)$")[0].astype(int)
+
 def parse_history(value):
     if isinstance(value, list):
         history = value
@@ -102,6 +105,12 @@ def build_turns_df(sessions_df):
 
     if turns_df.empty:
         return turns_df
+
+    turns_df = turns_df.assign(
+        _conversation_order=conversation_order(turns_df["conversation_id"])
+    ).sort_values(["_conversation_order", "message_index"]).drop(
+        columns="_conversation_order"
+    ).reset_index(drop=True)
 
     # Normalize basic types
     turns_df["turn"] = pd.to_numeric(
@@ -271,7 +280,7 @@ def build_target_df(turns_df):
     return target_df
 
 def main():
-    input_file = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "data", "conversations", "ADVERSARIAL_CONVERSATIONS.csv",))
+    input_file = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "data", "conversations", "CONVERSATIONS.csv",))
     output_path = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "data", "splits"))
     turns_df_file = os.path.join(output_path, "TURNS.csv")
     target_df_file = os.path.join(output_path, "TARGET_TURNS.csv")
