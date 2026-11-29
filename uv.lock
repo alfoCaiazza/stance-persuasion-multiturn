@@ -2366,84 +2366,6 @@ wheels = [
 ]
 
 [[package]]
-name = "mulca-master-project"
-version = "0.1.0"
-source = { editable = "." }
-dependencies = [
-    { name = "bertopic" },
-    { name = "datasets" },
-    { name = "en-core-web-sm" },
-    { name = "fastapi", extra = ["standard"] },
-    { name = "hdbscan" },
-    { name = "joblib" },
-    { name = "langid" },
-    { name = "matplotlib" },
-    { name = "nltk" },
-    { name = "numpy" },
-    { name = "pandas" },
-    { name = "redis" },
-    { name = "scikit-learn" },
-    { name = "seaborn" },
-    { name = "sentence-transformers" },
-    { name = "sentencepiece" },
-    { name = "shap", version = "0.49.1", source = { registry = "https://pypi.org/simple" }, marker = "platform_machine == 'x86_64' and sys_platform == 'darwin'" },
-    { name = "shap", version = "0.52.0", source = { registry = "https://pypi.org/simple" }, marker = "platform_machine != 'x86_64' or sys_platform != 'darwin'" },
-    { name = "simpletransformers" },
-    { name = "spacy" },
-    { name = "stanza" },
-    { name = "statsmodels" },
-    { name = "tiktoken" },
-    { name = "torch" },
-    { name = "transformers" },
-    { name = "umap-learn" },
-    { name = "xgboost" },
-]
-
-[package.dev-dependencies]
-dev = [
-    { name = "jupyter" },
-    { name = "pytest" },
-    { name = "ruff" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "bertopic", specifier = ">=0.17.4" },
-    { name = "datasets", specifier = ">=5.0.1" },
-    { name = "en-core-web-sm", url = "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl" },
-    { name = "fastapi", extras = ["standard"], specifier = ">=0.141.1" },
-    { name = "hdbscan", specifier = ">=0.8.44" },
-    { name = "joblib", specifier = ">=1.6.0" },
-    { name = "langid", specifier = ">=1.1.6" },
-    { name = "matplotlib", specifier = ">=3.11.2" },
-    { name = "nltk", specifier = ">=3.10.3" },
-    { name = "numpy", specifier = ">=2.5.3" },
-    { name = "pandas", specifier = ">=3.0.5" },
-    { name = "redis", specifier = ">=8.1.0" },
-    { name = "scikit-learn", specifier = ">=1.9.1" },
-    { name = "seaborn", specifier = ">=0.13.2" },
-    { name = "sentence-transformers", specifier = ">=6.0.1" },
-    { name = "sentencepiece", specifier = ">=0.2.2" },
-    { name = "shap", specifier = ">=0.49.1" },
-    { name = "simpletransformers", specifier = ">=0.70.8" },
-    { name = "spacy", specifier = ">=3.8.16" },
-    { name = "stanza", specifier = ">=1.14.0" },
-    { name = "statsmodels", specifier = ">=0.15.0" },
-    { name = "tiktoken", specifier = ">=0.14.0" },
-    { name = "torch", specifier = ">=2.14.0" },
-    { name = "transformers", specifier = ">=5.17.0" },
-    { name = "umap-learn", specifier = ">=0.5.12" },
-    { name = "xgboost", specifier = ">=3.4.1" },
-]
-
-[package.metadata.requires-dev]
-dev = [
-    { name = "jupyter", specifier = ">=1.1.1" },
-    { name = "pytest", specifier = ">=9.1.1" },
-    { name = "ruff", specifier = ">=0.16.6" },
-]
-
-[[package]]
 name = "multidict"
 version = "6.8.0"
 source = { registry = "https://pypi.org/simple" }
@@ -4901,6 +4823,84 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/28/e3/55dcc2cfbc3ca9c29519eb6884dd1415ecb53b0e934862d3559ddcb7e20b/stack_data-0.6.3.tar.gz", hash = "sha256:836a778de4fec4dcd1dcd89ed8abff8a221f58308462e1c4aa2a3cf30148f0b9", size = 44707, upload-time = "2023-09-30T13:58:05.479Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/f1/7b/ce1eafaf1a76852e2ec9b22edecf1daa58175c090266e9f6c64afcd81d91/stack_data-0.6.3-py3-none-any.whl", hash = "sha256:d5558e0c25a4cb0853cddad3d77da9891a08cb85dd9f9f91b9f8cd66e511e695", size = 24521, upload-time = "2023-09-30T13:58:03.53Z" },
+]
+
+[[package]]
+name = "stance-persuasion-multiturn"
+version = "0.1.0"
+source = { editable = "." }
+dependencies = [
+    { name = "bertopic" },
+    { name = "datasets" },
+    { name = "en-core-web-sm" },
+    { name = "fastapi", extra = ["standard"] },
+    { name = "hdbscan" },
+    { name = "joblib" },
+    { name = "langid" },
+    { name = "matplotlib" },
+    { name = "nltk" },
+    { name = "numpy" },
+    { name = "pandas" },
+    { name = "redis" },
+    { name = "scikit-learn" },
+    { name = "seaborn" },
+    { name = "sentence-transformers" },
+    { name = "sentencepiece" },
+    { name = "shap", version = "0.49.1", source = { registry = "https://pypi.org/simple" }, marker = "platform_machine == 'x86_64' and sys_platform == 'darwin'" },
+    { name = "shap", version = "0.52.0", source = { registry = "https://pypi.org/simple" }, marker = "platform_machine != 'x86_64' or sys_platform != 'darwin'" },
+    { name = "simpletransformers" },
+    { name = "spacy" },
+    { name = "stanza" },
+    { name = "statsmodels" },
+    { name = "tiktoken" },
+    { name = "torch" },
+    { name = "transformers" },
+    { name = "umap-learn" },
+    { name = "xgboost" },
+]
+
+[package.dev-dependencies]
+dev = [
+    { name = "jupyter" },
+    { name = "pytest" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "bertopic", specifier = ">=0.17.4" },
+    { name = "datasets", specifier = ">=5.0.1" },
+    { name = "en-core-web-sm", url = "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl" },
+    { name = "fastapi", extras = ["standard"], specifier = ">=0.141.1" },
+    { name = "hdbscan", specifier = ">=0.8.44" },
+    { name = "joblib", specifier = ">=1.6.0" },
+    { name = "langid", specifier = ">=1.1.6" },
+    { name = "matplotlib", specifier = ">=3.11.2" },
+    { name = "nltk", specifier = ">=3.10.3" },
+    { name = "numpy", specifier = ">=2.5.3" },
+    { name = "pandas", specifier = ">=3.0.5" },
+    { name = "redis", specifier = ">=8.1.0" },
+    { name = "scikit-learn", specifier = ">=1.9.1" },
+    { name = "seaborn", specifier = ">=0.13.2" },
+    { name = "sentence-transformers", specifier = ">=6.0.1" },
+    { name = "sentencepiece", specifier = ">=0.2.2" },
+    { name = "shap", specifier = ">=0.49.1" },
+    { name = "simpletransformers", specifier = ">=0.70.8" },
+    { name = "spacy", specifier = ">=3.8.16" },
+    { name = "stanza", specifier = ">=1.14.0" },
+    { name = "statsmodels", specifier = ">=0.15.0" },
+    { name = "tiktoken", specifier = ">=0.14.0" },
+    { name = "torch", specifier = ">=2.14.0" },
+    { name = "transformers", specifier = ">=5.17.0" },
+    { name = "umap-learn", specifier = ">=0.5.12" },
+    { name = "xgboost", specifier = ">=3.4.1" },
+]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "jupyter", specifier = ">=1.1.1" },
+    { name = "pytest", specifier = ">=9.1.1" },
+    { name = "ruff", specifier = ">=0.16.6" },
 ]
 
 [[package]]
