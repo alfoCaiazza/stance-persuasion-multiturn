@@ -1,0 +1,6 @@
+triad,n_valid,raw_agreement,cohen_kappa,gwet_ac1,adjudication_rate,n_adjudicated,sided_with_annotator_1,pct_sided_annotator_1,sided_with_annotator_2,pct_sided_annotator_2
+"('qwen2.5:7b', 'gemma2:9b', 'glm4:9b')",5,0.8,0.5454545454545454,0.6551724137931035,0.2,1,0,0.0,1,1.0
+"('llama3.1:8b', 'gemma2:9b', 'glm4:9b')",5,1.0,1.0,1.0,0.0,0,0,0.0,0,0.0
+"('mistral:7b', 'qwen2.5:7b', 'glm4:9b')",5,0.8,0.0,0.7560975609756099,0.2,1,0,0.0,1,1.0
+"('qwen2.5:7b', 'llama3.1:8b', 'gemma2:9b')",5,0.6,0.16666666666666663,0.23076923076923075,0.4,2,0,0.0,2,1.0
+"('gemma2:9b', 'llama3.1:8b', 'qwen2.5:7b')",5,1.0,1.0,1.0,0.0,0,0,0.0,0,0.0
