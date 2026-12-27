@@ -29,6 +29,7 @@ dependencies = [
     "spacy>=3.8.16",
     "stanza>=1.14.0",
     "statsmodels>=0.15.0",
+    "streamlit>=1.64.0",
     "tiktoken>=0.14.0",
     "torch>=2.14.0",
     "transformers>=5.17.0",
